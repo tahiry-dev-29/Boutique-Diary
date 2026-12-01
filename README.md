@@ -1,4 +1,4 @@
-# Boutique Diary
+# Boutique
 
 > Modern fashion e-commerce platform — catalog, cart, orders, payments, blog and full admin dashboard. Built with Next.js 16 App Router, Prisma 7 and Neon Postgres.
 
